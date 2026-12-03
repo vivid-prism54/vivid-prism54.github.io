@@ -1,0 +1,1061 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成认动漫官网_2026秋季新番追番指南_国漫与日番分类列表</title>
+<meta name="description" content="成认动漫官网汇总2026秋季新番与国漫连载，提供追番时间表、分集更新记录、类型分类入口、评分榜单与观看顺序建议，适合追番党与初次入坑的观众挑选条目。">
+<meta name="keywords" content="2026秋季新番,国漫连载,追番时间表,分集更新,番剧评分">
+<style>
+:root{
+  --ink:#12151f;
+  --ink-2:#2a3040;
+  --muted:#5f6879;
+  --line:#e2e5ee;
+  --bg:#f5f6fa;
+  --panel:#ffffff;
+  --brand:#3b46d6;
+  --brand-deep:#232a8f;
+  --accent:#f0563f;
+  --accent-soft:#fff0ec;
+  --gold:#c99a2e;
+  --radius:14px;
+  --radius-s:9px;
+  --shadow:0 1px 2px rgba(18,21,31,.05),0 8px 24px rgba(18,21,31,.06);
+  --shadow-s:0 1px 3px rgba(18,21,31,.07);
+  --ann-h:38px;
+  --head-h:64px;
+  --max:1360px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+  font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+
+/* ---------- 吸顶公告条 ---------- */
+.announce{
+  position:sticky;top:0;z-index:60;height:var(--ann-h);
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand) 60%,#4b57ea);
+  color:#eef0ff;display:flex;align-items:center;overflow:hidden;
+}
+.announce-in{
+  max-width:var(--max);margin:0 auto;padding:0 20px;width:100%;
+  display:flex;align-items:center;gap:12px;font-size:13px;
+}
+.announce .pill{
+  flex:0 0 auto;background:var(--accent);color:#fff;font-size:11px;font-weight:700;
+  padding:1px 8px;border-radius:20px;letter-spacing:.5px;
+}
+.announce-track{overflow:hidden;white-space:nowrap;flex:1}
+.announce-track span{display:inline-block;padding-right:40px}
+.announce .dot{opacity:.55;padding:0 6px}
+
+/* ---------- 页头 ---------- */
+.site-head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-in{
+  max-width:var(--max);margin:0 auto;padding:0 20px;height:var(--head-h);
+  display:flex;align-items:center;gap:22px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.logo svg{width:34px;height:34px;flex:0 0 auto}
+.logo-txt{font-size:19px;font-weight:800;letter-spacing:.5px}
+.logo-txt small{display:block;font-size:10px;font-weight:500;color:var(--muted);letter-spacing:2px;line-height:1}
+.head-nav{display:flex;gap:4px;flex:1;flex-wrap:wrap}
+.head-nav a{
+  padding:6px 11px;border-radius:8px;font-size:14px;color:var(--ink-2);font-weight:500;
+}
+.head-nav a:hover{background:#eef0fb;color:var(--brand-deep)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{
+  display:flex;align-items:center;gap:6px;background:#f0f2f8;border:1px solid var(--line);
+  border-radius:22px;padding:5px 6px 5px 13px;
+}
+.search-box input{
+  border:0;background:transparent;font-size:13px;width:150px;color:var(--ink);outline:none;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:18px;padding:5px 13px;font-size:12.5px;font-weight:600;
+}
+.btn-ghost{
+  border:1px solid var(--line);background:#fff;border-radius:20px;padding:6px 14px;font-size:13px;font-weight:600;color:var(--ink-2);
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+.menu-toggle{display:none}
+
+/* ---------- 布局 ---------- */
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;grid-template-columns:186px minmax(0,1fr) 292px;gap:26px;
+  padding:26px 0 10px;align-items:start;
+}
+section[id],article[id],div[id]{scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 14px)}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  margin:24px 0 0;border-radius:20px;overflow:hidden;position:relative;
+  background:radial-gradient(120% 130% at 88% 10%,#3a45d6 0%,#232a8f 45%,#151a52 100%);
+  color:#fff;box-shadow:var(--shadow);
+}
+.hero-in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:16px;padding:40px 38px 34px}
+.hero h1{font-size:clamp(30px,4vw,46px);letter-spacing:1px;font-weight:900}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:2px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);border-radius:20px;padding:3px 12px;margin-bottom:14px;
+}
+.hero .kicker i{width:6px;height:6px;border-radius:50%;background:var(--accent);display:block}
+.hero p.lead{margin-top:14px;font-size:15px;line-height:1.85;color:#dfe2ff;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hero-actions a{
+  border-radius:22px;padding:9px 20px;font-size:14px;font-weight:700;border:1px solid transparent;
+}
+.hero-actions .primary{background:#fff;color:var(--brand-deep)}
+.hero-actions .primary:hover{background:#e8eaff}
+.hero-actions .secondary{border-color:rgba(255,255,255,.42);color:#fff}
+.hero-actions .secondary:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;gap:26px;margin-top:26px;flex-wrap:wrap}
+.hero-stats div{font-size:12px;color:#b9bffb}
+.hero-stats b{display:block;font-size:21px;color:#fff;font-weight:800;line-height:1.2}
+.hero-visual{position:relative;min-height:220px;display:flex;align-items:center;justify-content:center}
+.hero-visual svg{width:100%;max-width:330px;height:auto}
+
+/* ---------- 通用板块 ---------- */
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-s)}
+.block{margin-bottom:26px}
+.block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+.block-head h2{font-size:20px;letter-spacing:.3px}
+.block-head h2 span{color:var(--brand);font-size:13px;font-weight:600;margin-left:8px;letter-spacing:0}
+.block-head .sub{font-size:13px;color:var(--muted)}
+.more-link{font-size:13px;color:var(--brand);font-weight:600;white-space:nowrap}
+.more-link:hover{text-decoration:underline}
+
+/* 左频道栏 */
+.channels{padding:16px 12px;position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px)}
+.channels h2{font-size:12px;letter-spacing:2px;color:var(--muted);font-weight:700;padding:0 8px 10px}
+.channels ul{display:flex;flex-direction:column;gap:2px}
+.channels a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:8px 10px;border-radius:8px;font-size:14px;color:var(--ink-2);font-weight:500;
+}
+.channels a em{font-style:normal;font-size:11px;color:var(--muted);background:#f0f2f8;border-radius:20px;padding:0 7px}
+.channels a:hover{background:#eef0fb;color:var(--brand-deep)}
+.channels .chan-note{margin-top:14px;padding:10px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted);line-height:1.7}
+
+/* 概览 */
+.overview{padding:24px 26px}
+.overview p+p{margin-top:12px}
+.overview .ov-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.ov-tags span{font-size:12.5px;background:#f0f2f8;border:1px solid var(--line);color:var(--ink-2);padding:3px 11px;border-radius:20px}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-s);display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card figure{margin:0;position:relative;aspect-ratio:4/3;background:#e9ecf5}
+.card figure img{width:100%;height:100%;object-fit:cover}
+.card .badge{
+  position:absolute;left:10px;top:10px;background:rgba(18,21,31,.78);color:#fff;
+  font-size:11px;font-weight:700;padding:2px 9px;border-radius:20px;backdrop-filter:blur(4px);
+}
+.card .score{
+  position:absolute;right:10px;top:10px;background:#fff;color:var(--accent);font-weight:800;
+  font-size:12.5px;padding:2px 8px;border-radius:6px;box-shadow:var(--shadow-s);
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px;line-height:1.4}
+.card-body p{font-size:13px;color:var(--muted);line-height:1.7;flex:1}
+.card-tags{display:flex;flex-wrap:wrap;gap:6px}
+.card-tags span{font-size:11.5px;color:var(--brand-deep);background:#eef0fb;border-radius:5px;padding:1px 7px}
+.card-foot{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:8px}
+
+/* 更新流 */
+.update-list{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-s)}
+.update-list li{display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 16px;border-bottom:1px solid var(--line);font-size:13.5px}
+.update-list li:last-child{border-bottom:0}
+.update-list li:hover{background:#fafbff}
+.update-list .t{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.update-list .nm{font-weight:600}
+.update-list .nm small{font-weight:400;color:var(--muted);margin-left:6px;font-size:12px}
+.update-list .tag{font-size:11px;border-radius:5px;padding:1px 8px;background:var(--accent-soft);color:#c33c26;white-space:nowrap}
+.update-list .tag.new{background:#e9f7ef;color:#1c7a4a}
+.update-list .tag.live{background:#fff4e0;color:#a5701a}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:14px 15px;display:flex;flex-direction:column;gap:4px;box-shadow:var(--shadow-s);
+}
+.cat:hover{border-color:var(--brand);background:#fafbff}
+.cat b{font-size:14.5px}
+.cat span{font-size:12px;color:var(--muted);line-height:1.6}
+
+/* 深度解析 */
+.deep{padding:26px 28px}
+.deep h2{font-size:21px;margin-bottom:6px}
+.deep .deep-lead{font-size:13.5px;color:var(--muted);margin-bottom:18px}
+.deep h3{font-size:16.5px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--brand)}
+.deep p{font-size:14.5px;color:var(--ink-2);margin-bottom:10px}
+.deep ul{display:flex;flex-direction:column;gap:7px;margin:8px 0 4px}
+.deep ul li{font-size:14px;color:var(--ink-2);padding-left:18px;position:relative}
+.deep ul li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:2px;background:var(--brand);opacity:.7}
+.deep .cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
+.deep .cmp div{background:#f7f8fd;border:1px solid var(--line);border-radius:var(--radius-s);padding:12px 14px}
+.deep .cmp b{display:block;font-size:13.5px;margin-bottom:4px}
+.deep .cmp p{font-size:12.8px;color:var(--muted);margin:0}
+
+/* 观看路径 */
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:12px}
+.step{
+  counter-increment:s;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:14px 16px 14px 56px;position:relative;box-shadow:var(--shadow-s);
+}
+.step::before{
+  content:counter(s,decimal-leading-zero);position:absolute;left:14px;top:13px;
+  width:30px;height:30px;border-radius:9px;background:var(--brand);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;
+}
+.step b{font-size:14.5px;display:block;margin-bottom:3px}
+.step p{font-size:13px;color:var(--muted)}
+
+/* FAQ */
+.faq{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-s)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  list-style:none;cursor:pointer;padding:15px 18px;font-size:14.5px;font-weight:600;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:19px;color:var(--brand);font-weight:400;line-height:1;flex:0 0 auto}
+.faq details[open] summary::after{content:"−"}
+.faq summary:hover{background:#fafbff}
+.faq .ans{padding:0 18px 16px;font-size:13.5px;color:var(--muted);line-height:1.8}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:12px}
+.cmt{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);padding:13px 15px;box-shadow:var(--shadow-s)}
+.cmt-top{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.avatar{width:28px;height:28px;border-radius:50%;flex:0 0 auto;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#fff}
+.cmt-top b{font-size:13px}
+.cmt-top time{font-size:11.5px;color:var(--muted);margin-left:auto}
+.cmt p{font-size:13px;color:var(--ink-2);line-height:1.72}
+.cmt .ref{font-size:11.5px;color:var(--brand);margin-top:6px;display:inline-block}
+
+/* 资讯 */
+.news-list{display:grid;gap:12px}
+.news{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);overflow:hidden;box-shadow:var(--shadow-s)}
+.news figure{margin:0;aspect-ratio:6/4;background:#e9ecf5}
+.news figure img{width:100%;height:100%;object-fit:cover}
+.news-body{padding:12px 15px 13px 0}
+.news-body h3{font-size:14.5px;margin-bottom:5px}
+.news-body p{font-size:12.8px;color:var(--muted);line-height:1.7}
+.news-body time{font-size:11.5px;color:var(--brand);font-weight:600;display:inline-block;margin-top:6px}
+
+/* 相关推荐标签索引 */
+.rel-tags{display:flex;flex-wrap:wrap;gap:9px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow-s)}
+.rel-tags a{
+  font-size:13px;border:1px solid var(--line);border-radius:20px;padding:5px 13px;color:var(--ink-2);
+  background:#fafbff;font-weight:500;
+}
+.rel-tags a:hover{border-color:var(--brand);color:var(--brand-deep);background:#eef0fb}
+
+/* 右栏 */
+.side{display:flex;flex-direction:column;gap:18px;position:sticky;top:calc(var(--ann-h) + var(--head-h) + 18px)}
+.side-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow-s)}
+.side-card h2{font-size:14px;letter-spacing:.5px;margin-bottom:12px;display:flex;align-items:center;gap:7px}
+.side-card h2::before{content:"";width:4px;height:14px;border-radius:2px;background:var(--accent)}
+.rank li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:8px;align-items:center;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.rank li:last-child{border-bottom:0}
+.rank .no{font-weight:800;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.rank li:nth-child(-n+3) .no{color:var(--accent)}
+.rank .nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank .val{font-size:11.5px;color:var(--muted)}
+.side-card.timeline ol{display:flex;flex-direction:column;gap:0}
+.tl-item{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;padding-bottom:12px;position:relative;font-size:12.8px}
+.tl-item:not(:last-child)::before{content:"";position:absolute;left:23px;top:16px;bottom:0;width:1px;background:var(--line)}
+.tl-item time{font-size:11.5px;color:var(--brand);font-weight:700;position:relative;padding-left:16px}
+.tl-item time::before{content:"";position:absolute;left:0;top:6px;width:7px;height:7px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px #eef0fb}
+.tl-item p{color:var(--ink-2);line-height:1.65}
+.side-search-feedback{font-size:12.5px;color:var(--muted);margin-top:8px;min-height:18px}
+.hidden{display:none !important}
+
+/* 页尾 */
+.site-foot{background:#12151f;color:#c7cbdb;margin-top:34px;padding:38px 0 22px;font-size:13px}
+.foot-in{max-width:var(--max);margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:26px}
+.foot-brand .logo-txt{color:#fff}
+.foot-brand .logo-txt small{color:#8b93ad}
+.foot-brand p{margin-top:12px;color:#8b93ad;line-height:1.8;max-width:34ch;font-size:12.5px}
+.foot-col h3{font-size:13px;color:#fff;margin-bottom:11px;letter-spacing:.5px}
+.foot-col a{display:block;color:#9299b1;padding:3px 0;font-size:12.5px}
+.foot-col a:hover{color:#fff}
+.foot-bottom{max-width:var(--max);margin:26px auto 0;padding:16px 20px 0;border-top:1px solid #232838;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#767e96;font-size:12px}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1140px){
+  .layout{grid-template-columns:170px minmax(0,1fr);}
+  .side{position:static;grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+}
+@media (max-width:1024px){
+  .hero-in{grid-template-columns:1fr;padding:32px 26px}
+  .hero-visual{min-height:auto;order:2;margin-top:6px}
+  .head-nav{display:none}
+  .menu-toggle{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;border-radius:20px;padding:6px 13px;font-size:13px;font-weight:600}
+  .head-in{gap:14px}
+  .search-box input{width:112px}
+}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr}
+  .channels{position:static;padding:14px}
+  .channels ul{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .channels a{padding:6px 11px;background:#f5f6fa;border:1px solid var(--line);font-size:13px}
+  .channels a em{display:none}
+  .channels .chan-note{display:none}
+  .news{grid-template-columns:110px minmax(0,1fr)}
+}
+@media (max-width:740px){
+  body{font-size:14.5px}
+  .announce-in{font-size:12px;padding:0 14px}
+  .wrap{padding:0 14px}
+  .head-in{padding:0 14px;height:auto;min-height:58px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .search-box{order:3;width:100%;margin-bottom:6px}
+  .search-box input{width:100%;flex:1}
+  .head-tools{flex:1;justify-content:flex-end}
+  .hero{margin-top:16px;border-radius:16px}
+  .hero-in{padding:26px 18px}
+  .hero-stats{gap:18px}
+  .hero-stats b{font-size:18px}
+  .overview,.deep{padding:20px 16px}
+  .side{grid-template-columns:1fr}
+  .update-list li{grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .update-list .t{grid-column:1/-1;font-size:11.5px}
+  .news{grid-template-columns:1fr}
+  .news figure{aspect-ratio:16/7}
+  .news-body{padding:12px 14px 14px}
+  .foot-in{grid-template-columns:1fr 1fr}
+  .card-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .card-body h3{font-size:14px}
+  .card-body p{font-size:12.3px}
+  .card-tags{display:none}
+  .comments{grid-template-columns:1fr}
+}
+@media (max-width:400px){
+  .card-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce" role="region" aria-label="站内更新公告">
+  <div class="announce-in">
+    <span class="pill">更新</span>
+    <div class="announce-track">
+      <span>11 月 25 日新增 9 条分集记录：《雾港来信》第 8 集、《星轨列车》第 21 集上线<span class="dot">·</span>秋季新番 12 部更新至中段<span class="dot">·</span>国漫《山海归墟》第二季定档 12 月 6 日</span>
+    </div>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="/#top" aria-label="成认动漫官网 首页">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#4b57ea"/><stop offset="1" stop-color="#232a8f"/>
+          </linearGradient>
+        </defs>
+        <rect x="2" y="2" width="44" height="44" rx="13" fill="url(#lg)"/>
+        <path d="M18 14.5c0-1.2 1.3-1.9 2.3-1.3l14 7.6c1 .6 1 2 0 2.6l-14 7.6c-1 .6-2.3-.1-2.3-1.3V14.5z" fill="#fff"/>
+        <circle cx="14.5" cy="35.5" r="3" fill="#f0563f"/>
+      </svg>
+      <span class="logo-txt">成认动漫官网<small>CHENG REN ANIME</small></span>
+    </a>
+    <nav class="head-nav" aria-label="主导航">
+      <a href="/#shouye">首页</a>
+      <a href="/#jingxuan">精选番剧</a>
+      <a href="/#gengxin">分集更新</a>
+      <a href="/#fenlei">类型分类</a>
+      <a href="/#jiedu">追番解析</a>
+      <a href="/#zixun">番剧资讯</a>
+      <a href="/#faq">常见问答</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search-box" role="search">
+        <input id="q" type="search" placeholder="搜番名 / 类型 / 标签" aria-label="站内内容查找">
+        <button id="qbtn" type="button">查找</button>
+      </div>
+      <a class="btn-ghost" href="/#gengxin">本周更新表</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav">频道</button>
+    </div>
+  </div>
+  <nav id="mobileNav" class="head-nav" style="display:none;padding:0 14px 10px;border-top:1px solid var(--line)" aria-label="移动频道导航">
+    <a href="/#shouye">首页</a>
+    <a href="/#jingxuan">精选番剧</a>
+    <a href="/#gengxin">分集更新</a>
+    <a href="/#fenlei">类型分类</a>
+    <a href="/#jiedu">追番解析</a>
+    <a href="/#zixun">番剧资讯</a>
+  </nav>
+</header>
+
+<div class="wrap" id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" id="shouye" aria-labelledby="h1title">
+    <div class="hero-in">
+      <div>
+        <span class="kicker"><i></i>2026 秋季档 · 第 48 周</span>
+        <h1 id="h1title">成认动漫官网</h1>
+        <p class="lead">这里收录 2026 年秋季新番与国漫连载的完整追番信息：分集上线时间、类型分类入口、评分与热度变化、观看顺序建议。既适合每周固定追更的老观众查时间表，也适合刚想入坑的人先挑一部判断值不值得追。</p>
+        <div class="hero-actions">
+          <a class="primary" href="/#jingxuan">看本周精选 12 部</a>
+          <a class="secondary" href="/#gengxin">查 11 月 25 日更新</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>86</b>在更番剧条目</div>
+          <div><b>9</b>今日新增分集</div>
+          <div><b>12</b>秋季新番入榜</div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 340 260">
+          <defs>
+            <linearGradient id="sc1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/>
+              <stop offset="1" stop-color="#c9ceff" stop-opacity=".35"/>
+            </linearGradient>
+          </defs>
+          <circle cx="170" cy="126" r="104" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="1"/>
+          <circle cx="170" cy="126" r="76" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="1"/>
+          <rect x="62" y="52" width="98" height="132" rx="10" fill="url(#sc1)" opacity=".92"/>
+          <rect x="72" y="64" width="78" height="44" rx="5" fill="#232a8f" opacity=".55"/>
+          <rect x="72" y="116" width="60" height="6" rx="3" fill="#232a8f" opacity=".4"/>
+          <rect x="72" y="130" width="78" height="6" rx="3" fill="#232a8f" opacity=".25"/>
+          <rect x="72" y="144" width="46" height="6" rx="3" fill="#232a8f" opacity=".25"/>
+          <rect x="176" y="78" width="104" height="118" rx="10" fill="#ffffff" opacity=".16"/>
+          <rect x="186" y="90" width="84" height="40" rx="5" fill="#ffffff" opacity=".3"/>
+          <rect x="186" y="140" width="66" height="6" rx="3" fill="#ffffff" opacity=".4"/>
+          <rect x="186" y="154" width="84" height="6" rx="3" fill="#ffffff" opacity=".22"/>
+          <circle cx="258" cy="72" r="16" fill="#f0563f"/>
+          <path d="M253 72l4 4 7-8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M32 206h276" stroke="#ffffff" stroke-opacity=".18" stroke-width="1"/>
+          <circle cx="70" cy="206" r="4" fill="#c9ceff"/>
+          <circle cx="128" cy="206" r="4" fill="#c9ceff" opacity=".6"/>
+          <circle cx="186" cy="206" r="4" fill="#c9ceff" opacity=".4"/>
+          <circle cx="244" cy="206" r="4" fill="#c9ceff" opacity=".25"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="channels panel" aria-label="频道索引">
+      <h2>频道索引</h2>
+      <ul>
+        <li><a href="/#jingxuan">精选番剧 <em>12</em></a></li>
+        <li><a href="/#gengxin">分集更新 <em>9</em></a></li>
+        <li><a href="/#fenlei">类型分类 <em>8</em></a></li>
+        <li><a href="/#jiedu">追番解析</a></li>
+        <li><a href="/#zhinan">观看路径</a></li>
+        <li><a href="/#faq">常见问答</a></li>
+        <li><a href="/#pinglun">观众评论</a></li>
+        <li><a href="/#zixun">番剧资讯</a></li>
+        <li><a href="/#tuijian">延伸推荐</a></li>
+        <li><a href="/#bangdan">热度榜单</a></li>
+      </ul>
+      <p class="chan-note">秋季档共 12 部新番在更，国漫连载 27 部。分集记录以日本时间与北京时间分别标注。</p>
+    </aside>
+
+    <!-- 中主内容 -->
+    <main>
+
+      <!-- 1 领域概览 -->
+      <section class="block" id="gaishu">
+        <div class="block-head">
+          <h2>2026 秋季番剧全景概览<span>领域速览</span></h2>
+        </div>
+        <div class="panel overview">
+          <p>番剧是一个以季为单位运转的内容领域。日本电视动画按 1 月、4 月、7 月、10 月四档播出，一季通常 12 至 13 集，跨季分割放送的作品会在第二季前留出空档；国产动画连载则多按平台排期走，周更为主，单集 15 至 24 分钟不等，年番与季番并存。理解这两套节奏差异，是判断“这部番现在追还是等完结”的第一步。</p>
+          <p>2026 年秋季档（10 月开播）目前已进入第 8 周，多数作品更新至第 7 至 8 集，正处在剧情转折集中出现的段落。本季值得关注的方向有四类：一是续作季，《星轨列车》第二季与《雾港来信》续篇都保持了前作口碑；二是改编向作品，《山海归墟》以长篇国漫形态进入第二季，世界观铺开明显加速；三是原创动画，《长夜灯塔》没有原作打底，前六集叙事密度较高；四是短篇泡面番，《午休三分钟》单集 4 分钟，适合碎片时间补完。</p>
+          <p>对观众来说，最实际的问题不是“哪部最好”，而是“我每周能稳定投入多少时间”。一集 24 分钟的正片，加上通勤与休息间隙，每周能稳定看 3 至 4 部已是常见上限。因此分类入口、分集记录和观看顺序建议，比单纯的推荐榜单更有参考价值。</p>
+          <div class="ov-tags">
+            <span>2026 秋季新番</span><span>国漫连载</span><span>分割放送</span><span>续作季</span><span>原创动画</span><span>泡面番</span><span>年番</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="block" id="jingxuan">
+        <div class="block-head">
+          <h2>精选番剧推荐<span>12 部可看条目</span></h2>
+          <a class="more-link" href="/#gengxin">看分集更新 →</a>
+        </div>
+        <div class="card-grid">
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/wugang-laixin01/400/300" width="400" height="300" loading="lazy" alt="雾港来信动画主视觉，雨夜码头与信件">
+              <span class="badge">悬疑</span><span class="score">9.1</span>
+            </figure>
+            <div class="card-body">
+              <h3>雾港来信</h3>
+              <p>以海港小城连环失踪案为轴，每集用一封未寄出的信推进线索。第 8 集揭开了邮局职员的旧身份，适合喜欢慢热推理的观众。</p>
+              <div class="card-tags"><span>推理</span><span>群像</span><span>雨夜氛围</span></div>
+              <div class="card-foot"><span>更新至 08 集</span><span>周三 22:00</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/xinggui-lieche02/400/300" width="400" height="300" loading="lazy" alt="星轨列车第二季剧照，夜行列车穿越星河">
+              <span class="badge">科幻</span><span class="score">8.8</span>
+            </figure>
+            <div class="card-body">
+              <h3>星轨列车 第二季</h3>
+              <p>续作把舞台从单列车扩展到整条轨道网络，第 21 集引入新的调度员阵营。世界观扩张明显，但前情回顾做得扎实，新观众也能跟上。</p>
+              <div class="card-tags"><span>续作</span><span>铁路</span><span>群像冒险</span></div>
+              <div class="card-foot"><span>更新至 21 集</span><span>周六 23:00</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/shanhai-guixu03/400/300" width="400" height="300" loading="lazy" alt="山海归墟第二季国漫海报，山海异兽与古城">
+              <span class="badge">国漫</span><span class="score">8.9</span>
+            </figure>
+            <div class="card-body">
+              <h3>山海归墟 第二季</h3>
+              <p>国漫年番代表，第二季把主线从寻人转向镇守归墟。打斗作画密度提升，第 6 集山海异兽出场段落被讨论较多。</p>
+              <div class="card-tags"><span>玄幻</span><span>年番</span><span>中式美术</span></div>
+              <div class="card-foot"><span>更新至 46 集</span><span>周六 10:00</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/changye-dengta04/400/300" width="400" height="300" loading="lazy" alt="长夜灯塔原创动画画面，灯塔与海岸线">
+              <span class="badge">原创</span><span class="score">8.5</span>
+            </figure>
+            <div class="card-body">
+              <h3>长夜灯塔</h3>
+              <p>本季原创动画里叙事最紧的一部，前六集围绕灯塔守夜人的记忆缺失展开，没有原作可对照，讨论区猜测帖密集。</p>
+              <div class="card-tags"><span>原创动画</span><span>心理悬疑</span><span>单场景</span></div>
+              <div class="card-foot"><span>更新至 07 集</span><span>周五 21:30</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/wuxiu-sannian05/400/300" width="400" height="300" loading="lazy" alt="午休三分钟泡面番封面，办公室午休场景">
+              <span class="badge">泡面番</span><span class="score">8.2</span>
+            </figure>
+            <div class="card-body">
+              <h3>午休三分钟</h3>
+              <p>单集 4 分钟的办公室轻喜剧，每集一个独立小事件。适合通勤或午休补完，不需要连续追，跳集也不影响理解。</p>
+              <div class="card-tags"><span>短篇</span><span>日常</span><span>轻喜剧</span></div>
+              <div class="card-foot"><span>更新至 09 集</span><span>周二 12:00</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/qingci-yuanye06/400/300" width="400" height="300" loading="lazy" alt="青瓷与荒野古装番剧照，瓷器工坊与远山">
+              <span class="badge">古装</span><span class="score">8.7</span>
+            </figure>
+            <div class="card-body">
+              <h3>青瓷与荒野</h3>
+              <p>以宋代窑场为背景的匠人题材，节奏偏慢但器物细节考究。第 5 集开窑段落被不少观众剪成短视频传播。</p>
+              <div class="card-tags"><span>匠人</span><span>慢节奏</span><span>器物考据</span></div>
+              <div class="card-foot"><span>更新至 06 集</span><span>周四 20:00</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/tieshi-jiaofeng07/400/300" width="400" height="300" loading="lazy" alt="铁狮交锋体育竞技番画面，拳台与观众席">
+              <span class="badge">竞技</span><span class="score">8.4</span>
+            </figure>
+            <div class="card-body">
+              <h3>铁狮交锋</h3>
+              <p>拳击题材，比赛分镜与体能训练描写扎实。第 7 集主角首次挑战分区冠军，节奏从铺垫转入正式赛程。</p>
+              <div class="card-tags"><span>热血</span><span>拳击</span><span>成长线</span></div>
+              <div class="card-foot"><span>更新至 07 集</span><span>周一 23:30</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/chaoyin-shudian08/400/300" width="400" height="300" loading="lazy" alt="潮音书店治愈系动画剧照，海边旧书店">
+              <span class="badge">治愈</span><span class="score">8.6</span>
+            </figure>
+            <div class="card-body">
+              <h3>潮音书店</h3>
+              <p>海边旧书店的单元剧结构，每集一位客人一本书。适合睡前单集观看，情绪落点克制，没有强冲突。</p>
+              <div class="card-tags"><span>日常</span><span>单元剧</span><span>书籍</span></div>
+              <div class="card-foot"><span>更新至 08 集</span><span>周日 19:00</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/yunshang-gongshi09/400/300" width="400" height="300" loading="lazy" alt="云上工事职场番海报，高空建筑工地与塔吊">
+              <span class="badge">职场</span><span class="score">8.3</span>
+            </figure>
+            <div class="card-body">
+              <h3>云上工事</h3>
+              <p>把职场剧搬到超高层建筑工地，专业术语密度不低。第 6 集关于安全标准的分歧，是整部戏第一次真正意义上的冲突爆发。</p>
+              <div class="card-tags"><span>职场</span><span>工程</span><span>群像</span></div>
+              <div class="card-foot"><span>更新至 06 集</span><span>周三 20:30</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/mengjing-bianli10/400/300" width="400" height="300" loading="lazy" alt="梦境便利店奇幻动画封面，深夜便利店与霓虹">
+              <span class="badge">奇幻</span><span class="score">8.1</span>
+            </figure>
+            <div class="card-body">
+              <h3>梦境便利店</h3>
+              <p>设定是深夜便利店只接待做梦的人，商品对应各自的执念。单元剧形式，单集故事完整，但主线在第 5 集后开始浮现。</p>
+              <div class="card-tags"><span>奇幻</span><span>单元剧</span><span>都市</span></div>
+              <div class="card-foot"><span>更新至 07 集</span><span>周五 24:00</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/beiji-tonghua11/400/300" width="400" height="300" loading="lazy" alt="北极童话低龄向动画画面，雪原与动物角色">
+              <span class="badge">亲子</span><span class="score">8.0</span>
+            </figure>
+            <div class="card-body">
+              <h3>北极童话</h3>
+              <p>低龄向但制作水准在线，每集讲一个极地动物的小故事。适合亲子共看，单集 12 分钟，配音语速适中。</p>
+              <div class="card-tags"><span>亲子</span><span>动物</span><span>科普</span></div>
+              <div class="card-foot"><span>更新至 10 集</span><span>周日 09:00</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <img src="https://picsum.photos/seed/heian-jiequ12/400/300" width="400" height="300" loading="lazy" alt="黑岸街区犯罪悬疑番剧照，雨夜街区">
+              <span class="badge">犯罪</span><span class="score">8.6</span>
+            </figure>
+            <div class="card-body">
+              <h3>黑岸街区</h3>
+              <p>双线叙事，警察线与线人线交替推进。第 7 集两条线首次正面交汇，前期铺垫的细节在此回收，建议从头连续看完。</p>
+              <div class="card-tags"><span>犯罪</span><span>双线叙事</span><span>都市</span></div>
+              <div class="card-foot"><span>更新至 07 集</span><span>周四 23:00</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="gengxin">
+        <div class="block-head">
+          <h2>11 月 25 日分集更新与热播动态<span>最新 10 条</span></h2>
+          <span class="sub">时间为北京时间，标注日本首播差异</span>
+        </div>
+        <ul class="update-list">
+          <li><span class="t">今天 22:00</span><span class="nm">雾港来信 <small>第 8 集《未寄出的第九封》已上线</small></span><span class="tag new">新集</span></li>
+          <li><span class="t">今天 21:30</span><span class="nm">长夜灯塔 <small>第 7 集播出，守夜人记忆线索补完</small></span><span class="tag new">新集</span></li>
+          <li><span class="t">今天 20:00</span><span class="nm">黑岸街区 <small>第 7 集双线正式交汇，评论区讨论激烈</small></span><span class="tag new">新集</span></li>
+          <li><span class="t">今天 19:00</span><span class="nm">潮音书店 <small>第 8 集《旧地图》上线，单元故事完结</small></span><span class="tag new">新集</span></li>
+          <li><span class="t">今天 12:00</span><span class="nm">午休三分钟 <small>第 9 集更新，单集 4 分钟</small></span><span class="tag new">新集</span></li>
+          <li><span class="t">昨天 23:00</span><span class="nm">星轨列车 第二季 <small>第 21 集上线，新调度员阵营登场</small></span><span class="tag">续作</span></li>
+          <li><span class="t">昨天 20:00</span><span class="nm">青瓷与荒野 <small>第 6 集开窑段落播出，器物考据被二次讨论</small></span><span class="tag">更新</span></li>
+          <li><span class="t">11 月 23 日</span><span class="nm">山海归墟 第二季 <small>官方宣布 12 月 6 日进入归墟篇主线</small></span><span class="tag live">预告</span></li>
+          <li><span class="t">11 月 22 日</span><span class="nm">铁狮交锋 <small>第 7 集分区冠军赛开打，赛程表同步放出</small></span><span class="tag">更新</span></li>
+          <li><span class="t">11 月 21 日</span><span class="nm">梦境便利店 <small>第 7 集上线，主线在单元故事中浮现</small></span><span class="tag">更新</span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="fenlei">
+        <div class="block-head">
+          <h2>按类型找番<span>8 个分类入口</span></h2>
+          <span class="sub">点击进入对应类型的分集列表</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="/#jingxuan"><b>悬疑推理</b><span>雾港来信、黑岸街区等 14 部</span></a>
+          <a class="cat" href="/#jingxuan"><b>科幻冒险</b><span>星轨列车、梦境便利店等 11 部</span></a>
+          <a class="cat" href="/#jingxuan"><b>国漫玄幻</b><span>山海归墟等年番与季番共 27 部</span></a>
+          <a class="cat" href="/#jingxuan"><b>古装匠人</b><span>青瓷与荒野等考据向作品 6 部</span></a>
+          <a class="cat" href="/#jingxuan"><b>热血竞技</b><span>铁狮交锋等体育题材 8 部</span></a>
+          <a class="cat" href="/#jingxuan"><b>治愈日常</b><span>潮音书店、午休三分钟等 16 部</span></a>
+          <a class="cat" href="/#jingxuan"><b>职场群像</b><span>云上工事等现实题材 7 部</span></a>
+          <a class="cat" href="/#jingxuan"><b>亲子科普</b><span>北极童话等低龄向 9 部</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="jiedu">
+        <div class="panel deep">
+          <h2>追番解析：秋季档怎么挑、怎么排期、怎么判断值不值得追</h2>
+          <p class="deep-lead">以下从类型差异、分集节奏、评价维度和投入成本四个角度展开，对象是本季具体作品，不涉及站内结构。</p>
+
+          <h3>一、季番、年番与分割放送的差别</h3>
+          <p>同样是“每周更新一集”，三种排期对追番体验影响很大。季番通常 12 至 13 集，三个月内完结，剧情结构相对完整，适合一次性判断好坏；年番如《山海归墟 第二季》以 46 集以上的长度铺开，前 10 集往往只是世界观引入，不能按季番标准评价；分割放送则把一季拆成两段，中间隔一个播出季，观众需要留意复播时间，否则容易断档。</p>
+          <ul>
+            <li>季番：12 至 13 集，三个月完结，适合先用三集判断。</li>
+            <li>年番：40 集以上，节奏起伏大，需要看长线主线推进。</li>
+            <li>分割放送：中间空档一到两个季度，复播前通常有总集篇。</li>
+          </ul>
+
+          <h3>二、本季三类作品的实际差异</h3>
+          <p>续作季的优势是世界观已经建立，观众可以直接进入剧情。《星轨列车 第二季》在第 21 集引入新阵营时，仍然保留了前情回顾段落，这是续作对新增观众的一种妥协。原创动画则是另一种情况，《长夜灯塔》没有原作打底，任何设定都只能从画面和对白里读，好处是没有剧透压力，坏处是信息密度高时容易跟不上。改编向作品介于两者之间，读过原作的观众会关注删改幅度，没读过的观众更在意叙事是否自洽。</p>
+          <div class="cmp">
+            <div><b>续作季</b><p>世界观成熟，进入门槛低，但新观众需要补前作或看总集篇。</p></div>
+            <div><b>原创动画</b><p>无剧透，讨论热度高，但前期信息量集中，容易劝退。</p></div>
+            <div><b>改编向</b><p>有原作参照，评价分化明显，删改幅度是核心讨论点。</p></div>
+          </div>
+
+          <h3>三、判断一部番值不值得追的四个维度</h3>
+          <p>评分只能作为起点，实际判断要看更具体的信号。第一是分集节奏是否稳定，前六集如果每集都靠悬念结尾硬拉，往往后期容易崩；第二是作画资源分配，重点集与过渡集的差距是否过大；第三是角色动机是否成立，尤其是悬疑类作品，动机不成立会让推理线失去意义；第四是更新是否稳定，延期与总集篇频繁出现时，追更体验会明显下降。</p>
+          <ul>
+            <li>节奏：连续三集以上只靠悬念收尾，需要警惕。</li>
+            <li>作画：重点集与过渡集差距过大，说明资源集中在前段。</li>
+            <li>动机：悬疑与犯罪题材中，动机链条断裂最影响观感。</li>
+            <li>稳定性：延期公告与总集篇频率，直接影响追更节奏。</li>
+          </ul>
+
+          <h3>四、每周时间怎么分配更合理</h3>
+          <p>按单集时长粗略估算：正片 24 分钟，加上片头片尾与缓冲，实际每集约 30 分钟。一周稳定看 3 部正片约需 1.5 小时，再加一部泡面番不到半小时。如果把年番也算进去，建议单独留出周末一段完整时间连续看两到三集，避免被单集悬念打断。《潮音书店》这类单元剧可以拆开单集观看，《黑岸街区》这类双线叙事则不建议跳集。</p>
+
+          <h3>五、评分之外该看什么</h3>
+          <p>秋季档进入第 8 周后，各作品的评分基本趋于稳定，此时更值得关注的是评论区里反复出现的关键词：是讨论剧情走向，还是讨论作画崩坏，还是讨论角色行为是否合理。讨论焦点的差异，往往比一个总分更能说明作品的实际状态。《青瓷与荒野》的讨论集中在器物细节，《铁狮交锋》集中在比赛分镜，两者的观众预期完全不同。</p>
+        </div>
+      </section>
+
+      <!-- 6 观看路径 -->
+      <section class="block" id="zhinan">
+        <div class="block-head">
+          <h2>新观众观看路径<span>从哪部开始、怎么投入时间</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step"><b>第一步：先确定每周可投入时长</b><p>每周能稳定看 2 小时以内，优先选一部正片加一部泡面番；能看 4 小时以上，再考虑同时追续作与年番。</p></div>
+          <div class="step"><b>第二步：从单元剧或短篇入门</b><p>《午休三分钟》《潮音书店》单集故事完整，跳集不影响理解，适合先建立观看习惯。</p></div>
+          <div class="step"><b>第三步：按类型锁定一部主线作品</b><p>喜欢推理从《雾港来信》开始，喜欢科幻从《星轨列车 第二季》开始，喜欢国漫从《山海归墟 第二季》开始。</p></div>
+          <div class="step"><b>第四步：用前三集做去留判断</b><p>三集之后仍无法记住主要角色与核心冲突，说明这部作品与你的偏好不匹配，可以及时止损。</p></div>
+          <div class="step"><b>第五步：进入连续追更后再补年番</b><p>年番体量大，建议在稳定追更一两部季番之后，再考虑把《山海归墟》这类长篇加入每周固定时段。</p></div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-head">
+          <h2>追番常见问答<span>6 个高频问题</span></h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>2026 秋季新番一般多久更新一集？</summary>
+            <div class="ans">日本电视动画按周更，多数作品固定在每周同一天的同一时段播出，一季 12 至 13 集。本季《雾港来信》为每周三 22:00，《星轨列车 第二季》为每周六 23:00。国漫连载如《山海归墟 第二季》为每周六 10:00 更新，年番通常不设总集篇空档。</div>
+          </details>
+          <details>
+            <summary>季番和年番的差别在哪，第一次追应该选哪种？</summary>
+            <div class="ans">季番三个月内完结，结构完整，适合用三集判断是否继续；年番 40 集以上，前期多为世界观铺垫，评价需要拉长看。第一次追更建议从季番或单元剧入手，等形成固定观看节奏后再补年番。</div>
+          </details>
+          <details>
+            <summary>《雾港来信》和《黑岸街区》都是悬疑，有什么区别？</summary>
+            <div class="ans">《雾港来信》是单线索慢热推理，每集用一封信推进，节奏偏缓；《黑岸街区》是警察线与线人线双线并行，冲突更外显。想看氛围与细节选前者，想看对抗与反转选后者。</div>
+          </details>
+          <details>
+            <summary>没看过第一季，能直接看《星轨列车 第二季》吗？</summary>
+            <div class="ans">可以，但建议先看第一季的总集篇或前六集。第二季第 21 集引入新调度员阵营时保留了前情回顾，但角色关系与既有设定仍依赖前作，直接进入会在中段出现理解断层。</div>
+          </details>
+          <details>
+            <summary>一部番值不值得追，通常看哪些标准？</summary>
+            <div class="ans">先看前三集的节奏是否稳定，再看重点集与过渡集的作画差距，然后确认角色动机是否成立，最后留意更新是否规律。评分只能作为参考，评论区反复讨论的焦点更能反映作品实际状态。</div>
+          </details>
+          <details>
+            <summary>泡面番和正片可以混着追吗？</summary>
+            <div class="ans">可以，而且推荐。泡面番单集 4 分钟左右，适合通勤与午休，不占用完整时段；正片放在晚上固定时间连续看。两者混排可以避免因单集悬念打断而影响作息。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="block" id="pinglun">
+        <div class="block-head">
+          <h2>观众评论<span>近期 16 条</span></h2>
+          <span class="sub">围绕具体条目与类型的讨论</span>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3b46d6">林</span><b>林间小满</b><time>11-25</time></div><p>雾港来信第 8 集那段邮局回忆拍得很克制，没有煽情，反而更难受。</p><span class="ref">《雾港来信》第 8 集</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#f0563f">阿</span><b>阿岚不吃香菜</b><time>11-25</time></div><p>星轨列车第二季的世界观扩得有点快，新调度员阵营我到现在还没分清谁是谁。</p><span class="ref">《星轨列车 第二季》</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#c99a2e">沉</span><b>沉默的卡带</b><time>11-24</time></div><p>长夜灯塔前六集信息密度高得离谱，建议一次看两集，不然真的会断线。</p><span class="ref">《长夜灯塔》</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#1c7a4a">青</span><b>青瓷爱好者</b><time>11-24</time></div><p>青瓷与荒野第 5 集开窑那段镜头语言很讲究，看得出做了器物考据。</p><span class="ref">《青瓷与荒野》</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a4bd6">北</span><b>北岸观潮</b><time>11-23</time></div><p>山海归墟第二季打斗确实比第一季强，但主线推进反而慢了，希望归墟篇能收回来。</p><span class="ref">《山海归墟 第二季》</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#2a8f9e">午</span><b>午休专业户</b><time>11-23</time></div><p>午休三分钟真的刚好够吃个饭，每集一个梗，不烧脑，推荐给上班族。</p><span class="ref">《午休三分钟》</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#d64b8a">铁</span><b>铁狮子头</b><time>11-22</time></div><p>铁狮交锋第 7 集分镜不错，但训练段落有点拖，希望后面别水。</p><span class="ref">《铁狮交锋》</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#4b6ad6">潮</span><b>潮声与书页</b><time>11-22</time></div><p>潮音书店适合睡前看，一集一个客人，看完心情很平。</p><span class="ref">《潮音书店》</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#7a6b3b">黑</span><b>黑岸老观众</b><time>11-21</time></div><p>黑岸街区第 7 集两条线终于碰上了，前面埋的线人细节回收得挺干净。</p><span class="ref">《黑岸街区》</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#2f7a5a">云</span><b>云上打工人</b><time>11-21</time></div><p>云上工事的专业术语确实多，但看进去之后挺有意思，工地质感做得好。</p><span class="ref">《云上工事》</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#b04b3b">梦</span><b>梦境收集者</b><time>11-20</time></div><p>梦境便利店的设定很讨巧，但第 5 集之后主线一出来，反而没单元剧好看了。</p><span class="ref">《梦境便利店》</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#3b8fd6">北</span><b>北极熊家长</b><time>11-20</time></div><p>陪孩子看北极童话，科普部分做得不错，语速也适合小朋友。</p><span class="ref">《北极童话》</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#6a4bd6">追</span><b>追番不熬夜</b><time>11-19</time></div><p>秋季档整体质量比夏季好，但每周要看的太多了，已经砍掉三部。</p><span class="ref">2026 秋季新番</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#d68b2a">分</span><b>分割放送受害者</b><time>11-18</time></div><p>分割放送真的容易断档，中间隔一个季度再回来，角色名字都想不起来。</p><span class="ref">分割放送</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#4b8a2f">原</span><b>原作党路过</b><time>11-17</time></div><p>这季改编向作品删改幅度都不小，但叙事还算自洽，没读过原作也能看懂。</p><span class="ref">改编向作品</span></div>
+          <div class="cmt"><div class="cmt-top"><span class="avatar" style="background:#8a2f5a">评</span><b>评分参考员</b><time>11-16</time></div><p>评分只能当参考，我一般看评论区在讨论作画还是剧情，比总分有用。</p><span class="ref">番剧评分</span></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="zixun">
+        <div class="block-head">
+          <h2>番剧资讯<span>6 条近期动态</span></h2>
+        </div>
+        <div class="news-list">
+          <article class="news">
+            <figure><img src="https://picsum.photos/seed/zixun-guixu01/600/400" width="600" height="400" loading="lazy" alt="山海归墟第二季归墟篇定档公告配图"></figure>
+            <div class="news-body">
+              <h3>《山海归墟 第二季》归墟篇定档 12 月 6 日</h3>
+              <p>官方公布归墟篇将于 12 月 6 日进入主线，第 46 集起更换片头曲，镇守主线正式展开。</p>
+              <time>2026-11-23</time>
+            </div>
+          </article>
+          <article class="news">
+            <figure><img src="https://picsum.photos/seed/zixun-xinggui02/600/400" width="600" height="400" loading="lazy" alt="星轨列车第二季新调度员阵营设定图"></figure>
+            <div class="news-body">
+              <h3>《星轨列车 第二季》第 21 集新增调度员阵营设定公开</h3>
+              <p>第 21 集上线后官方补发新阵营设定图，涉及三名关键角色的职务与所属线路。</p>
+              <time>2026-11-24</time>
+            </div>
+          </article>
+          <article class="news">
+            <figure><img src="https://picsum.photos/seed/zixun-wugang03/600/400" width="600" height="400" loading="lazy" alt="雾港来信第8集剧照，邮局内景"></figure>
+            <div class="news-body">
+              <h3>《雾港来信》第 8 集回收邮局职员旧身份线索</h3>
+              <p>第 8 集《未寄出的第九封》上线，邮局职员旧身份揭开，前期信件线索集中回收。</p>
+              <time>2026-11-25</time>
+            </div>
+          </article>
+          <article class="news">
+            <figure><img src="https://picsum.photos/seed/zixun-tieshi04/600/400" width="600" height="400" loading="lazy" alt="铁狮交锋分区冠军赛赛程表配图"></figure>
+            <div class="news-body">
+              <h3>《铁狮交锋》分区冠军赛程表公布，第 7 集正式开打</h3>
+              <p>官方公布分区冠军赛完整赛程，第 7 集起进入正式比赛阶段，共四场对决。</p>
+              <time>2026-11-22</time>
+            </div>
+          </article>
+          <article class="news">
+            <figure><img src="https://picsum.photos/seed/zixun-fenge05/600/400" width="600" height="400" loading="lazy" alt="秋季档分割放送作品排期表配图"></figure>
+            <div class="news-body">
+              <h3>秋季档三部作品确认采用分割放送，复播集中在明年 1 月</h3>
+              <p>本季三部作品确认分割放送，第二段复播集中在 2027 年 1 月，复播前将播总集篇。</p>
+              <time>2026-11-19</time>
+            </div>
+          </article>
+          <article class="news">
+            <figure><img src="https://picsum.photos/seed/zixun-chaoyin06/600/400" width="600" height="400" loading="lazy" alt="潮音书店第8集旧地图单元剧照"></figure>
+            <div class="news-body">
+              <h3>《潮音书店》第 8 集单元故事完结，旧地图线索收束</h3>
+              <p>第 8 集《旧地图》上线，书店客人的单元故事告一段落，后半季将转入店主主线。</p>
+              <time>2026-11-25</time>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="tuijian">
+        <div class="block-head">
+          <h2>延伸推荐与专题索引<span>具体方向词</span></h2>
+          <span class="sub">与热门榜单角度不同，这里指向可继续挖的方向</span>
+        </div>
+        <div class="rel-tags">
+          <a href="/#jiedu">分割放送补番顺序</a>
+          <a href="/#jiedu">原创动画的剧透风险</a>
+          <a href="/#zhinan">年番前期观看策略</a>
+          <a href="/#jingxuan">双线叙事犯罪题材</a>
+          <a href="/#jingxuan">匠人题材器物考据</a>
+          <a href="/#jingxuan">单元剧结构推荐</a>
+          <a href="/#gengxin">周三更新番剧一览</a>
+          <a href="/#faq">前三集去留判断</a>
+        </div>
+      </section>
+
+      <!-- 11 补充板块：热度榜单 -->
+      <section class="block" id="bangdan">
+        <div class="block-head">
+          <h2>本周热度榜单<span>截至 11 月 25 日</span></h2>
+          <span class="sub">按本周讨论量与追更人数综合排序</span>
+        </div>
+        <div class="panel" style="padding:8px 18px 14px;overflow-x:auto">
+          <table style="width:100%;border-collapse:collapse;font-size:13.5px;min-width:420px">
+            <thead>
+              <tr style="text-align:left;color:var(--muted);font-size:12px">
+                <th style="padding:9px 0;font-weight:600">排名</th>
+                <th style="padding:9px 0;font-weight:600">条目</th>
+                <th style="padding:9px 0;font-weight:600">类型</th>
+                <th style="padding:9px 0;font-weight:600">本周讨论</th>
+                <th style="padding:9px 0;font-weight:600">状态</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-top:1px solid var(--line)"><td style="padding:9px 0;font-weight:800;color:var(--accent)">01</td><td style="padding:9px 0;font-weight:600">雾港来信</td><td style="padding:9px 0;color:var(--muted)">悬疑推理</td><td style="padding:9px 0;color:var(--muted)">4260</td><td style="padding:9px 0;color:var(--muted)">更新至 08</td></tr>
+              <tr style="border-top:1px solid var(--line)"><td style="padding:9px 0;font-weight:800;color:var(--accent)">02</td><td style="padding:9px 0;font-weight:600">山海归墟 第二季</td><td style="padding:9px 0;color:var(--muted)">国漫玄幻</td><td style="padding:9px 0;color:var(--muted)">3890</td><td style="padding:9px 0;color:var(--muted)">更新至 46</td></tr>
+              <tr style="border-top:1px solid var(--line)"><td style="padding:9px 0;font-weight:800;color:var(--accent)">03</td><td style="padding:9px 0;font-weight:600">星轨列车 第二季</td><td style="padding:9px 0;color:var(--muted)">科幻冒险</td><td style="padding:9px 0;color:var(--muted)">3510</td><td style="padding:9px 0;color:var(--muted)">更新至 21</td></tr>
+              <tr style="border-top:1px solid var(--line)"><td style="padding:9px 0;font-weight:800">04</td><td style="padding:9px 0;font-weight:600">黑岸街区</td><td style="padding:9px 0;color:var(--muted)">犯罪</td><td style="padding:9px 0;color:var(--muted)">2870</td><td style="padding:9px 0;color:var(--muted)">更新至 07</td></tr>
+              <tr style="border-top:1px solid var(--line)"><td style="padding:9px 0;font-weight:800">05</td><td style="padding:9px 0;font-weight:600">长夜灯塔</td><td style="padding:9px 0;color:var(--muted)">原创动画</td><td style="padding:9px 0;color:var(--muted)">2640</td><td style="padding:9px 0;color:var(--muted)">更新至 07</td></tr>
+              <tr style="border-top:1px solid var(--line)"><td style="padding:9px 0;font-weight:800">06</td><td style="padding:9px 0;font-weight:600">青瓷与荒野</td><td style="padding:9px 0;color:var(--muted)">古装匠人</td><td style="padding:9px 0;color:var(--muted)">2110</td><td style="padding:9px 0;color:var(--muted)">更新至 06</td></tr>
+              <tr style="border-top:1px solid var(--line)"><td style="padding:9px 0;font-weight:800">07</td><td style="padding:9px 0;font-weight:600">铁狮交锋</td><td style="padding:9px 0;color:var(--muted)">热血竞技</td><td style="padding:9px 0;color:var(--muted)">1980</td><td style="padding:9px 0;color:var(--muted)">更新至 07</td></tr>
+              <tr style="border-top:1px solid var(--line)"><td style="padding:9px 0;font-weight:800">08</td><td style="padding:9px 0;font-weight:600">潮音书店</td><td style="padding:9px 0;color:var(--muted)">治愈日常</td><td style="padding:9px 0;color:var(--muted)">1760</td><td style="padding:9px 0;color:var(--muted)">更新至 08</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="side" aria-label="辅助信息">
+      <div class="side-card">
+        <h2>本周热度前六</h2>
+        <ol class="rank">
+          <li><span class="no">01</span><span class="nm">雾港来信</span><span class="val">9.1</span></li>
+          <li><span class="no">02</span><span class="nm">山海归墟 第二季</span><span class="val">8.9</span></li>
+          <li><span class="no">03</span><span class="nm">星轨列车 第二季</span><span class="val">8.8</span></li>
+          <li><span class="no">04</span><span class="nm">青瓷与荒野</span><span class="val">8.7</span></li>
+          <li><span class="no">05</span><span class="nm">黑岸街区</span><span class="val">8.6</span></li>
+          <li><span class="no">06</span><span class="nm">潮音书店</span><span class="val">8.6</span></li>
+        </ol>
+      </div>
+      <div class="side-card timeline">
+        <h2>秋季档时间线</h2>
+        <ol>
+          <li class="tl-item"><time>10-02</time><p>秋季档首批 7 部作品开播</p></li>
+          <li class="tl-item"><time>10-18</time><p>《雾港来信》第 3 集口碑上升</p></li>
+          <li class="tl-item"><time>11-06</time><p>《星轨列车 第二季》复播进入新篇章</p></li>
+          <li class="tl-item"><time>11-19</time><p>三部作品确认分割放送</p></li>
+          <li class="tl-item"><time>11-23</time><p>《山海归墟》归墟篇定档 12-06</p></li>
+          <li class="tl-item"><time>11-25</time><p>本日新增 9 条分集记录</p></li>
+        </ol>
+      </div>
+      <div class="side-card">
+        <h2>站内查找</h2>
+        <p style="font-size:12.5px;color:var(--muted);line-height:1.75">输入番名或类型词，例如“雾港”“国漫”“泡面番”，可直接定位到本页对应条目。</p>
+        <div class="side-search-feedback" id="sideFeedback" aria-live="polite">在顶部搜索框输入关键词后按“查找”。</div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <div class="logo" style="gap:10px">
+        <svg viewBox="0 0 48 48" aria-hidden="true" style="width:32px;height:32px">
+          <rect x="2" y="2" width="44" height="44" rx="13" fill="#3b46d6"/>
+          <path d="M18 14.5c0-1.2 1.3-1.9 2.3-1.3l14 7.6c1 .6 1 2 0 2.6l-14 7.6c-1 .6-2.3-.1-2.3-1.3V14.5z" fill="#fff"/>
+          <circle cx="14.5" cy="35.5" r="3" fill="#f0563f"/>
+        </svg>
+        <span class="logo-txt">成认动漫官网<small>CHENG REN ANIME</small></span>
+      </div>
+      <p>聚焦 2026 秋季新番与国漫连载的追番信息：分集更新、类型分类、评分榜单与观看顺序建议。</p>
+    </div>
+    <div class="foot-col">
+      <h3>追番栏目</h3>
+      <a href="/#jingxuan">精选番剧</a>
+      <a href="/#gengxin">分集更新</a>
+      <a href="/#fenlei">类型分类</a>
+      <a href="/#bangdan">热度榜单</a>
+    </div>
+    <div class="foot-col">
+      <h3>内容解析</h3>
+      <a href="/#jiedu">追番解析</a>
+      <a href="/#zhinan">观看路径</a>
+      <a href="/#faq">常见问答</a>
+      <a href="/#zixun">番剧资讯</a>
+    </div>
+    <div class="foot-col">
+      <h3>社区</h3>
+      <a href="/#pinglun">观众评论</a>
+      <a href="/#tuijian">延伸推荐</a>
+      <a href="/#gaishu">领域概览</a>
+      <a href="/#shouye">返回首屏</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 成认动漫官网 · 条目与评分为示例信息，以实际播出为准</span>
+    <span>分集时间标注以北京时间为主，日本首播另行说明</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var btn = document.getElementById('qbtn');
+  var fb = document.getElementById('sideFeedback');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var updates = Array.prototype.slice.call(document.querySelectorAll('.update-list li'));
+  var news = Array.prototype.slice.call(document.querySelectorAll('.news'));
+  var cmts = Array.prototype.slice.call(document.querySelectorAll('.cmt'));
+  var cats = Array.prototype.slice.call(document.querySelectorAll('.cat'));
+  var all = cards.concat(updates, news, cmts, cats);
+
+  function reset(){
+    all.forEach(function(el){ el.classList.remove('hidden'); });
+    fb.textContent = '在顶部搜索框输入关键词后按“查找”。';
+  }
+
+  function search(){
+    var kw = (q.value || '').trim().toLowerCase();
+    if(!kw){ reset(); return; }
+    var hit = 0;
+    all.forEach(function(el){
+      var text = (el.textContent || '').toLowerCase();
+      if(text.indexOf(kw) > -1){ el.classList.remove('hidden'); hit++; }
+      else{ el.classList.add('hidden'); }
+    });
+    if(hit === 0){
+      fb.textContent = '没有找到与“' + q.value + '”匹配的条目，可尝试番名、类型词或标签。';
+    }else{
+      fb.textContent = '找到 ' + hit + ' 条与“' + q.value + '”相关的内容，已在本页高亮保留。';
+    }
+  }
+
+  btn.addEventListener('click', search);
+  q.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); search(); }
+  });
+  q.addEventListener('input', function(){ if(!q.value.trim()) reset(); });
+
+  var mt = document.getElementById('menuToggle');
+  var mn = document.getElementById('mobileNav');
+  mt.addEventListener('click', function(){
+    var open = mt.getAttribute('aria-expanded') === 'true';
+    mt.setAttribute('aria-expanded', open ? 'false' : 'true');
+    mn.style.display = open ? 'none' : 'flex';
+  });
+  mn.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mt.setAttribute('aria-expanded','false');
+      mn.style.display = 'none';
+    }
+  });
+})();
+</script>
+</body>
+                                                                                 </html>
